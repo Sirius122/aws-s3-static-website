@@ -23,5 +23,3 @@ Sirius122
 - The bucket policy gives public read access only (s3:GetObject), so visitors can view the site but cannot upload, edit or delete files.
 - Public read access is needed because this is a public website.
 - The S3 website endpoint uses HTTP, not HTTPS.
-- 
-- 
