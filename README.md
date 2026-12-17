@@ -19,3 +19,9 @@ Website](http:/sirius122-first-website-2026.s3-website.eu-north-1.amazonaws.com)
 Europe (stockholm) - 'eu-north-1'
 ## Author 
 Sirius122
+## Security Notes
+- The bucket policy gives public read access only (s3:GetObject), so visitors can view the site but cannot upload, edit or delete files.
+- Public read access is needed because this is a public website.
+- The S3 website endpoint uses HTTP, not HTTPS.
+- 
+- 
