@@ -40,3 +40,7 @@ This policy allows anyone to read (download) files from the bucket, and nothing 
 ]
 }
 ```
+## Lessons Learned
+- An IAM policy says what a user or role can do. A bucket policy is attached to the bucket and says who can access it.
+-  Public read access should be limited to s3:GetObject only (least privilege).
+-  The S3 website endpoint only supports HTTP. HTTPS would need Cloudfront, which I plan to learn next.
